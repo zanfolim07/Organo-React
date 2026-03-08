@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Organo-React/static/css/main.ba9afcc3.css",
+    "main.js": "/Organo-React/static/js/main.0dfb84cc.js",
+    "index.html": "/Organo-React/index.html",
+    "main.ba9afcc3.css.map": "/Organo-React/static/css/main.ba9afcc3.css.map",
+    "main.0dfb84cc.js.map": "/Organo-React/static/js/main.0dfb84cc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ba9afcc3.css",
+    "static/js/main.0dfb84cc.js"
+  ]
+}
